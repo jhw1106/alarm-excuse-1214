@@ -1,6 +1,7 @@
-// Mornings Were Negotiable — the alarm clock's excuse for not waking you.
-// Specific, relatable, one line; at most 200 characters,
-// written to /output/entry.txt for the judge.
+// Mornings Were Negotiable — the alarm clock pleads its case.
+// Nine snoozes turned a wake-up call into a relationship,
+// so this one line, at most 200 characters, is its defence,
+// written to /output/entry.txt for the judge to weigh.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
